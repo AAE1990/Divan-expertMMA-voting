@@ -13,23 +13,29 @@ export default function Home() {
       <section className="w-full py-20 px-4 border-b border-white/5 bg-gradient-to-b from-primary/10 to-transparent">
         <div className="max-w-5xl mx-auto text-center space-y-6">
           <div className="space-y-2">
-            <h1 className="text-3xl sm:text-5xl md:text-7xl font-black italic uppercase tracking-tighter break-words">
+            <h1 className="text-3xl sm:text-5xl md:text-5xl lg:text-7xl font-black italic uppercase tracking-tighter break-words">
               {t('title')}
             </h1>
             <p className="text-xl md:text-2xl font-bold text-primary uppercase tracking-widest opacity-90">
               {t('subtitle')}
             </p>
           </div>
-          
+
           <p className="max-w-2xl mx-auto text-muted-foreground text-lg md:text-xl font-medium leading-relaxed">
             {t('description')}
           </p>
 
-          <div className="flex flex-col sm:flex-row justify-center gap-4 pt-6">
-            <Link href="/voting" className={cn(buttonVariants({ size: "lg" }), "font-bold uppercase tracking-widest px-8 py-7 text-lg")}>
+          <div className="flex flex-col lg:flex-row justify-center items-center gap-4 pt-6 w-full">
+            <Link
+              href="/voting"
+              className={cn(buttonVariants({ size: "lg" }), "w-full sm:w-[280px] lg:w-auto font-bold uppercase tracking-widest px-6 lg:px-8 py-6 lg:py-7 text-base lg:text-lg")}
+            >
               {t('ctaPredict')}
             </Link>
-            <Link href="/rating" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "font-bold uppercase tracking-widest px-8 py-7 text-lg border-2")}>
+            <Link
+              href="/rating"
+              className={cn(buttonVariants({ size: "lg", variant: "outline" }), "w-full sm:w-[280px] lg:w-auto font-bold uppercase tracking-widest px-6 lg:px-8 py-6 lg:py-7 text-base lg:text-lg border-2")}
+            >
               {t('ctaRating')}
             </Link>
           </div>
@@ -39,7 +45,7 @@ export default function Home() {
       {/* FEATURES SECTION (Фишки) */}
       <section className="w-full py-20 px-4 max-w-6xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          
+
           <div className="flex flex-col items-center text-center space-y-4 p-6 rounded-2xl bg-secondary/5 border border-white/5">
             <div className="p-3 rounded-full bg-primary/10 text-primary">
               <BarChart3 className="size-8" />
@@ -83,11 +89,11 @@ export default function Home() {
           <p className="text-muted-foreground text-lg max-w-2xl">
             {t('newsSubtitle')}
           </p>
-          
+
           <NewsBlock />
         </div>
       </section>
-   </div>
- );
+    </div>
+  );
 }
 
