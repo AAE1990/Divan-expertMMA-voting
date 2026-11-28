@@ -66,9 +66,9 @@ export default function PeopleChampPage() {
 
   return (
     <div className="container mx-auto py-10 px-4 max-w-4xl">
-      <div className="flex items-center justify-center mb-10">
-        <Scale className="size-10 mr-4 text-primary" />
-        <h1 className="text-4xl font-black uppercase tracking-tighter italic">
+      <div className="flex items-center justify-center gap-3 sm:gap-4 mb-10 text-center">
+        <Scale className="size-8 sm:size-10 text-primary shrink-0" />
+        <h1 className="text-3xl sm:text-4xl font-black uppercase tracking-tighter italic">
           {t('title')}
         </h1>
       </div>
