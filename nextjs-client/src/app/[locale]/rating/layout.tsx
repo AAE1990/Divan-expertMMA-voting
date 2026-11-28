@@ -9,7 +9,6 @@ interface LayoutProps {
 export async function generateMetadata({ params }: Omit<LayoutProps, 'children'>): Promise<Metadata> {
   const { locale } = await params;
 
-  // Достаем перевод из пространства имен "Leaderboard", которое ты показал на скриншоте!
   const t = await getTranslations({ locale, namespace: 'Leaderboard' });
 
   const ratingTitle = t('title') || (locale === 'ru' ? 'Рейтинг экспертов' : 'Leaderboard');

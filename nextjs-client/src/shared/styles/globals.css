@@ -9,6 +9,12 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Запрещаем Radix UI / Shadcn добавлять сдвиг при открытии Select и модалок */
+body[data-scroll-locked] {
+  margin-right: 0 !important;
+  padding-right: 0 !important;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
